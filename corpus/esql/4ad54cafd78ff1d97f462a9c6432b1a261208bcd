@@ -1,0 +1,1 @@
+FROM a,b,c || MV_EXPAND wx | DI | LIMIT 1000 | MV_EXPAND 1 | EVAL u = 1 | STATS s => 0 | EVAL v  | DROP k | LI | MV_EXPAND wx | DISSE k | LIMIT 1000 | MV_EXPAND 1 | EVAL u = 1 | STATS s => 0 | EVAL v = s * 2 | KEEP v, kEEP v, k  R|ENAME
