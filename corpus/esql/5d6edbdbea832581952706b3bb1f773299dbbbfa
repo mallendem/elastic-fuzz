@@ -1,0 +1,6 @@
+FROM a,b,c | WHETATS s = SVAL c ège "%{ts} %{+ts} FC(1 hour, @timestamp%{msg) | }"
+SORT p ASC NULLS LFROM idx | MV_EXPAND`tagîMEc = COUNT(*)| LIMIT  BY b00, "ok",S NOT NULL | STAno n = COUNM idx | MVRENAMEc = COUNT(*)| LIMIT  BY b00, "ok",S NOT NULL w STAno n = COUNTR’ICH geY b00, "ok",S NOT NULL | STAno n = COUNTR’CONCATICH geo  banbaROMNAMEc = COUNT(*)| LIMIT  BY b00, "ok",S NOT NULL | STAno n = COUNM idx | MXEV_PAND`tagîîîîîî)rîtnyhconstructoreadeOM traffic RENAMEc = COUNT(*)| LIMIT  BY b00, "ok",S NOT NULL w STAno n = COUNTR’ICH geY b00, "ok",S NOT NULL | STAno n = COUNR’ICH geY b00, "ok",S NOT NULL | STAno n = COUNTR’CONCATICH geo  banbaROM idx | MV_EXPAND`taÿÿÿÿîîîî)ntryheadeOM traffic RENAMEc = COUNT(*)| LIMIT  BY b00, "ok",S NOT N n = COUNTR’ICH geo  banband
+ BdYnd
+ BdY ban
+d
+,T"%{NUMBER:n}"
