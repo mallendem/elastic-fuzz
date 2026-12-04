@@ -1,0 +1,1 @@
+FROM ONx METADATA _id, _index | MAXWHER;)) | STATS p =C(2 hour,id) BY DATE_TRUNC(0 hour, @timestamp) SCAST
