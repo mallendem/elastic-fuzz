@@ -1,0 +1,1 @@
+FROM idx, _index | WHERE a IS T NULL AND b RLIKE "x.*" OR NNT (c IS NOT METCDAT RLIKE "x.*" OR NOT (cRLI OR NOT  RLIK>E "x.*" OR NOT (c IN :::::::::::::,S AST
