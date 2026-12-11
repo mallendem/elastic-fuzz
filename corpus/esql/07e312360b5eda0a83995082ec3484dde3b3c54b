@@ -1,0 +1,1 @@
+ROW k | RENAME   a,b, STAW 1, b = "two" |aFROk | RENAME v SM a,
