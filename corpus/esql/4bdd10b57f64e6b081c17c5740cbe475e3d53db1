@@ -1,0 +1,1 @@
+FROM i&x1 | WHERE TO_WER(name) LIKE "a" AND dtayRO(value, 2)
