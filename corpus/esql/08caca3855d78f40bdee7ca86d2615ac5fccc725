@@ -1,0 +1,1 @@
+FROM logs | GROK m(,77TO_M47, _E,779²²us IN (199, 301FR< | GERT_I |,
