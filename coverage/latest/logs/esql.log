@@ -8,12 +8,12 @@ INFO: using inputs from: /github/workspace/build-out/dummy_corpus_dir_for_esql
 INFO: using inputs from: /github/workspace/cifuzz-corpus/esql
 Dictionary: 4 entries
 INFO: Running with entropic power schedule (0xFF, 100).
-INFO: Seed: 185066905
-INFO: Loaded 6 modules   (16384 inline 8-bit counters): 512 [0x7f580c34e010, 0x7f580c34e210), 512 [0x7f580c34e210, 0x7f580c34e410), 1024 [0x7f580c34e410, 0x7f580c34e810), 2048 [0x7f580c34e810, 0x7f580c34f010), 4096 [0x7f580c34f010, 0x7f580c350010), 8192 [0x7f580c350010, 0x7f580c352010), 
-INFO: Loaded 6 PC tables (16384 PCs): 512 [0x7f57e2fbf010,0x7f57e2fc1010), 512 [0x7f57e2fc1010,0x7f57e2fc3010), 1024 [0x7f57e2fc3010,0x7f57e2fc7010), 2048 [0x7f57e2fc7010,0x7f57e2fcf010), 4096 [0x7f57e2fcf010,0x7f57e2fdf010), 8192 [0x7f57e2fdf010,0x7f57e2fff010), 
-MERGE-OUTER: 10749 files, 0 in the initial corpus, 0 processed earlier
+INFO: Seed: 1882114700
+INFO: Loaded 6 modules   (16384 inline 8-bit counters): 512 [0x7f638beff010, 0x7f638beff210), 512 [0x7f638beff210, 0x7f638beff410), 1024 [0x7f638beff410, 0x7f638beff810), 2048 [0x7f638beff810, 0x7f638bf00010), 4096 [0x7f638bf00010, 0x7f638bf01010), 8192 [0x7f638bf01010, 0x7f638bf03010), 
+INFO: Loaded 6 PC tables (16384 PCs): 512 [0x7f638aefe010,0x7f638af00010), 512 [0x7f638af00010,0x7f638af02010), 1024 [0x7f638af02010,0x7f638af06010), 2048 [0x7f638af06010,0x7f638af0e010), 4096 [0x7f638af0e010,0x7f638af1e010), 8192 [0x7f638af1e010,0x7f638af3e010), 
+MERGE-OUTER: 10763 files, 0 in the initial corpus, 0 processed earlier
 MERGE-OUTER: attempt 1
 MERGE-OUTER: successful in 1 attempt(s)
-MERGE-OUTER: the control file has 1325580 bytes
+MERGE-OUTER: the control file has 1327197 bytes
 MERGE-OUTER: consumed 0Mb (342Mb rss) to parse the control file
-MERGE-OUTER: 1093 new files with 18854 new features added; 2818 new coverage edges
+MERGE-OUTER: 1090 new files with 18855 new features added; 2818 new coverage edges
